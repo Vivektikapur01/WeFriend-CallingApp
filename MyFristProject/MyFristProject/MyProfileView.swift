@@ -12,24 +12,7 @@ struct MyProfileView: View {
     var body: some View {
        // NavigationStack{
         VStack{
-            //            HStack{
-            //                Button(action:{}){
-            //                    Image(systemName: "chevron.left")
-            //                        .font(.title)
-            //                        .foregroundColor(.black)
-            //                }
-            //                Spacer()
-            //                Text("My Profile")
-            //                    .font(.title)
-            //                    .bold()
-            //
-            //                Spacer()
-            //            }
-            //            .padding(.horizontal)
-            //            Divider()
-            //                .overlay(.black)
-            //                .padding(.horizontal)
-            //                .padding(.bottom,20)
+
             HStack(spacing:20){
                 Image("CallBoy")
                 VStack(alignment: .leading){
